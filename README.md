@@ -24,6 +24,15 @@ On the official SciEntsBank **Unseen Questions** split, fine-tuning helped MiniL
 
 **Decision: keep human review.** None of the 159 thresholds tested on separate calibration data met the preset requirements for precision, contradiction risk, and minimum coverage. The resulting policy routed all 733 UQ answers to human review. The table shows raw model predictions; those errors still matter.
 
+<details>
+<summary>Watch the 10-second results recap</summary>
+
+![Two frames compare the unseen-question metrics and confusion matrices](reports/nli/benchmark-preview.gif)
+
+Rendered from the published charts with the [RepoReel](https://github.com/Junghwan0516/reporeel) rendering engine.
+
+</details>
+
 ## From raw answers to a review decision
 
 | Stage | What I studied or built | Where to see it |
